@@ -4,6 +4,29 @@
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) [![CI](https://github.com/eniohenrique/data-engineering-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/eniohenrique/data-engineering-pipeline/actions/workflows/ci.yml)
 
+
+## Demonstração online | Live demo
+
+[**Acessar demonstração interativa**](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site/demo.html?project=data) · [Portfólio profissional](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site)
+
+A demo executa validação, deduplicação, quarentena e auditoria em memória a partir de um CSV sintético editável. Clique em Executar ETL novamente para verificar a idempotência. A implementação web não conecta ao SQLite; o pipeline original é executado localmente pelas instruções abaixo.
+
+![Screenshot real da demonstração web](docs/demo.jpg)
+
+### Arquitetura da versão web
+
+```mermaid
+flowchart LR
+ A[CSV editável] --> B[Parser e validação JS]
+ B --> C{Registro válido?}
+ C -->|Sim| D[Map de pedidos e deduplicação]
+ C -->|Não ou conflito| E[Quarentena em memória]
+ D --> F[Dashboard e auditoria]
+ E --> F
+```
+
+A arquitetura original do laboratório está documentada abaixo.
+
 Projeto independente de portfólio que simula a ingestão de pedidos fictícios. O objetivo é demonstrar controles de qualidade, detecção de duplicidade, tratamento de registros inválidos e auditoria de processamento.
 
 ## Arquitetura
