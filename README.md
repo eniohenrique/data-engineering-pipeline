@@ -7,7 +7,7 @@
 
 ## Demonstração online | Live demo
 
-[**Acessar demonstração interativa**](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site/demo.html?project=data) · [Portfólio profissional](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site)
+[**Acessar demonstração interativa**](https://eniohenrique.github.io/demo.html?project=data) · [Portfólio profissional](https://eniohenrique.github.io)
 
 A demo executa validação, deduplicação, quarentena e auditoria em memória a partir de um CSV sintético editável. Clique em Executar ETL novamente para verificar a idempotência. A implementação web não conecta ao SQLite; o pipeline original é executado localmente pelas instruções abaixo.
 
